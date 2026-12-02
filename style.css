@@ -1024,3 +1024,5 @@ input, textarea, select, button { font-family: inherit; }
 .mt-1rem { margin-top: 1rem; }
 .mt-075rem { margin-top: 0.75rem; }
 .checkout-summary-title { font-weight: 700; margin-bottom: 8px; font-family: 'Playfair Display', serif; }
+.product-img-blank { background: var(--bg); border: 1px solid var(--border); }
+.product-img-wrap .product-img-blank { border: none; border-bottom: 1px solid var(--border); }

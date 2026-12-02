@@ -12,40 +12,54 @@ const ADDONS = [
 
 /* ========== PRODUCT DATA ========== */
 const PRODUCTS = [
-  // FRESH CREAM
-  { id: 1, name: 'Strawberry Cake', cat: 'fresh-cream', desc: 'Fresh cream with luscious strawberries', img: 'gallery/Strawberry Cake.webp', prices: [{ label: '500gm', val: 300 }, { label: '1kg', val: 600 }], badge: 'Popular' },
-  { id: 2, name: 'Mango Cream Cake', cat: 'fresh-cream', desc: 'Tropical mango with fresh cream layers', img: 'gallery/Mango Cream Cake.webp', prices: [{ label: '500gm', val: 300 }, { label: '1kg', val: 600 }] },
-  { id: 3, name: 'Blueberry Cake', cat: 'fresh-cream', desc: 'Bursting blueberries in silky cream', img: 'gallery/Blueberry Cake.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
-  { id: 4, name: 'Butterscotch Cake', cat: 'fresh-cream', desc: 'Classic butterscotch with nutty crunch', img: 'gallery/Butterscotch Cake.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }], badge: 'Bestseller' },
-  { id: 5, name: 'Rasamalai Cake', cat: 'fresh-cream', desc: 'Unique fusion of rasamalai & cream', img: 'gallery/Rasamalai Cake.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
-  { id: 6, name: 'Mixed Fruit Cake', cat: 'fresh-cream', desc: 'Seasonal fresh fruits on cream base', img: 'gallery/Mixed Fruit Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
-  { id: 7, name: 'Vanilla Cream Cake', cat: 'fresh-cream', desc: 'Light, airy classic vanilla fresh cream', img: 'gallery/Vanilla Cream Cake.webp', prices: [{ label: '500gm', val: 250 }, { label: '1kg', val: 400 }] },
+  // CLASSIC CAKES
+  { id: 1, name: 'Vanilla', cat: 'classic', desc: 'Light, airy classic vanilla eggless cake', img: 'gallery/Vanilla Cream Cake.webp', prices: [{ label: '500gm', val: 300 }, { label: '1kg', val: 550 }] },
+  { id: 2, name: 'Black Forest', cat: 'classic', desc: 'Dark chocolate with cherries & fresh cream', img: 'gallery/Black Forest Cake.webp', prices: [{ label: '500gm', val: 300 }, { label: '1kg', val: 550 }] },
+  { id: 3, name: 'Strawberry', cat: 'classic', desc: 'Fresh cream with luscious strawberries', img: 'gallery/Strawberry Cake.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }], badge: 'Popular' },
+  { id: 4, name: 'Mango', cat: 'classic', desc: 'Tropical mango with fresh cream layers', img: 'gallery/Mango Cream Cake.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
+  { id: 5, name: 'Pineapple', cat: 'classic', desc: 'Refreshing pineapple chunks with silky cream', img: '', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
+  { id: 6, name: 'White Forest', cat: 'classic', desc: 'White chocolate with cherries & cream', img: 'gallery/White Forest Cake.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
+  { id: 7, name: 'Blueberry', cat: 'classic', desc: 'Bursting blueberries in silky cream', img: 'gallery/Blueberry Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
+  { id: 8, name: 'Butterscotch', cat: 'classic', desc: 'Classic butterscotch with nutty crunch', img: 'gallery/Butterscotch Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }], badge: 'Bestseller' },
+  { id: 9, name: 'Rasmalai', cat: 'classic', desc: 'Unique fusion of rasmalai & cream', img: 'gallery/Rasamalai Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
+  { id: 10, name: 'Choco Truffle', cat: 'classic', desc: 'Silky smooth chocolate truffle ganache', img: 'gallery/Choco Truffle.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
+  { id: 11, name: 'Choco Oreo', cat: 'classic', desc: 'Chocolate cake crowned with Oreos', img: 'gallery/Choco Oreo.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }], badge: 'Bestseller' },
+  { id: 12, name: 'Black Currant', cat: 'classic', desc: 'Tangy-sweet black currant fresh cream cake', img: '', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
+  { id: 13, name: 'Caramel', cat: 'classic', desc: 'Smooth golden caramel cream delight', img: '', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
+  { id: 14, name: 'Oreo Cream', cat: 'classic', desc: 'Creamy vanilla base loaded with Oreo cookies', img: '', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
 
-  // PREMIUM
-  { id: 8, name: 'White Forest Cake', cat: 'premium', desc: 'White chocolate with cherries & cream', img: 'gallery/White Forest Cake.webp', prices: [{ label: '500gm', val: 300 }, { label: '1kg', val: 600 }] },
-  { id: 9, name: 'Red Velvet Cake', cat: 'premium', desc: 'Iconic red velvet with cream cheese frosting', img: 'gallery/Red Velvet Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }], badge: 'Premium' },
-  { id: 10, name: 'Oreo Red Velvet', cat: 'premium', desc: 'Red velvet loaded with Oreo crumbs', img: 'gallery/Oreo Red Velvet.webp', prices: [{ label: '500gm', val: 450 }, { label: '1kg', val: 900 }], badge: 'Special' },
-  { id: 11, name: 'Black Forest Cake', cat: 'premium', desc: 'Dark chocolate with cherries & cream', img: 'gallery/Black Forest Cake.webp', prices: [{ label: '500gm', val: 250 }, { label: '1kg', val: 400 }] },
+  // PREMIUM CAKES
+  { id: 15, name: 'Choco Fudge', cat: 'premium', desc: 'Dense, rich chocolate fudge layers', img: 'gallery/Choco Fudge Cake.webp', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 900 }], badge: 'Fav' },
+  { id: 16, name: 'Choco Almond', cat: 'premium', desc: 'Rich chocolate with toasted almonds', img: 'gallery/Choco Almond.webp', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 900 }] },
+  { id: 17, name: 'Honey Almond', cat: 'premium', desc: 'Natural honey glaze with crunchy almonds', img: '', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 900 }] },
+  { id: 18, name: 'Red Velvet', cat: 'premium', desc: 'Iconic red velvet with cream cheese frosting', img: 'gallery/Red Velvet Cake.webp', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 900 }], badge: 'Premium' },
+  { id: 19, name: 'Brownie Blast', cat: 'premium', desc: 'Fudgy brownie chunks in every bite', img: 'gallery/Brownie Blast Cake.webp', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 900 }] },
+  { id: 20, name: 'Cherry Chocolate', cat: 'premium', desc: 'Rich chocolate layered with sweet cherries', img: '', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 900 }] },
+  { id: 21, name: 'Choco Chips', cat: 'premium', desc: 'Moist cake loaded with choco chips', img: 'gallery/Choco Chips Cake.webp', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 900 }], badge: 'Bestseller' },
+  { id: 22, name: 'Choco Scotch', cat: 'premium', desc: 'Chocolate meets butterscotch heaven', img: 'gallery/Choco Scotch.webp', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 1100 }] },
+  { id: 23, name: 'Choco Crisps', cat: 'premium', desc: 'Velvety chocolate with crunchy crisps', img: '', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 1100 }] },
+  { id: 24, name: 'Fresh Fruit Cake', cat: 'premium', desc: 'Seasonal fresh fruits on cream base', img: 'gallery/Mixed Fruit Cake.webp', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 1100 }] },
+  { id: 25, name: 'Arabian Delight', cat: 'premium', desc: 'Rich dry-fruit & dates inspired cake', img: '', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 1100 }] },
+  { id: 26, name: 'Red Cherry', cat: 'premium', desc: 'Luscious red cherries layered in fresh cream', img: '', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 1100 }] },
+  { id: 27, name: 'Berry Blast', cat: 'premium', desc: 'Vibrant medley of fresh mixed berries', img: '', prices: [{ label: '500gm', val: 550 }, { label: '1kg', val: 1100 }] },
 
-  // CHOCOLATE
-  { id: 12, name: 'Choco Scotch', cat: 'chocolate', desc: 'Chocolate meets butterscotch heaven', img: 'gallery/Choco Scotch.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
-  { id: 13, name: 'Choco Fudge Cake', cat: 'chocolate', desc: 'Dense, rich chocolate fudge layers', img: 'gallery/Choco Fudge Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }], badge: 'Fav' },
-  { id: 14, name: 'Brownie Blast Cake', cat: 'chocolate', desc: 'Fudgy brownie chunks in every bite', img: 'gallery/Brownie Blast Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
-  { id: 15, name: 'Choco Dry Fruit & Nuts', cat: 'chocolate', desc: 'Chocolate packed with premium nuts', img: 'gallery/Choco Dry Fruit & Nuts.webp', prices: [{ label: '500gm', val: 450 }, { label: '1kg', val: 900 }], badge: 'Premium' },
-  { id: 16, name: 'Choco Truffle', cat: 'chocolate', desc: 'Silky smooth chocolate truffle ganache', img: 'gallery/Choco Truffle.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
-  { id: 17, name: 'Choco Mango', cat: 'chocolate', desc: 'Chocolate & mango tropical fusion', img: 'gallery/Choco Mango.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }] },
-  { id: 18, name: 'Choco Almond', cat: 'chocolate', desc: 'Rich chocolate with toasted almonds', img: 'gallery/Choco Almond.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
-  { id: 19, name: 'Choco Oreo', cat: 'chocolate', desc: 'Chocolate cake crowned with Oreos', img: 'gallery/Choco Oreo.webp', prices: [{ label: '500gm', val: 350 }, { label: '1kg', val: 700 }], badge: 'Bestseller' },
-  { id: 20, name: 'Choco Kit Kat', cat: 'chocolate', desc: 'Wrapped in Kit Kat bars all around', img: 'gallery/Choco Kit Kat.webp', prices: [{ label: '500gm', val: 500 }, { label: '1kg', val: 950 }], badge: 'Trending' },
-  { id: 21, name: 'Choco Cashew Overloaded', cat: 'chocolate', desc: 'Loaded with cashews & chocolate', img: 'gallery/Choco Cashew Overloaded.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }] },
-  { id: 22, name: 'Choco Chips Cake', cat: 'chocolate', desc: 'Moist cake loaded with choco chips', img: 'gallery/Choco Chips Cake.webp', prices: [{ label: '500gm', val: 400 }, { label: '1kg', val: 800 }], badge: 'Bestseller' },
-  { id: 23, name: 'Pinata Cake', cat: 'special', desc: 'Surprise-filled cake for extra fun!', img: 'gallery/pinata.webp', prices: [{ label: '500gm', val: 600 }, { label: '1kg', val: 1200 }], badge: 'Hit!' },
+  // GOURMET CAKES
+  { id: 28, name: 'Choco Kit Kat', cat: 'gourmet', desc: 'Wrapped in Kit Kat bars all around', img: 'gallery/Choco Kit Kat.webp', prices: [{ label: '500gm', val: 600 }, { label: '1kg', val: 1150 }], badge: 'Trending' },
+  { id: 29, name: 'Tiramisu', cat: 'gourmet', desc: 'Classic espresso & mascarpone layered cake', img: '', prices: [{ label: '500gm', val: 650 }, { label: '1kg', val: 1250 }] },
+  { id: 30, name: 'Pista Delight', cat: 'gourmet', desc: 'Creamy roasted pistachio gourmet cake', img: '', prices: [{ label: '500gm', val: 650 }, { label: '1kg', val: 1250 }] },
+  { id: 31, name: 'White Chocolate Truffle', cat: 'gourmet', desc: 'Silky Belgian-style white chocolate ganache', img: '', prices: [{ label: '500gm', val: 650 }, { label: '1kg', val: 1250 }] },
+  { id: 32, name: 'Cadbury Cake', cat: 'gourmet', desc: 'Rich Cadbury dairy milk chocolate indulgence', img: '', prices: [{ label: '500gm', val: 650 }, { label: '1kg', val: 1250 }] },
 
-  // BUTTER CREAM
-  { id: 24, name: 'Vanilla Butter Cream', cat: 'butter-cream', desc: 'Classic vanilla with silky butter cream', img: 'gallery/Vanilla Butter Cream.webp', prices: [{ label: '1kg', val: 400 }] },
-  { id: 25, name: 'Chocolate Butter Cream', cat: 'butter-cream', desc: 'Rich chocolate butter cream delight', img: 'gallery/Chocolate Butter Cream.webp', prices: [{ label: '1kg', val: 400 }] },
-  { id: 26, name: 'Butterscotch Butter Cream', cat: 'butter-cream', desc: 'Sweet butterscotch with creamy frosting', img: 'gallery/Butterscotch Butter Cream.jpg', prices: [{ label: '1kg', val: 400 }] },
-  { id: 27, name: 'Honey Cake', cat: 'butter-cream', desc: 'Drizzled with pure natural honey', img: 'gallery/Honey Cake.webp', prices: [{ label: '1kg', val: 600 }], badge: 'Special' },
+  // SIGNATURE LUXURY CAKES
+  { id: 33, name: 'Ferrero Rocher', cat: 'signature-luxury', desc: 'Luxury hazelnut chocolate topped with Ferrero Rocher', img: '', prices: [{ label: '500gm', val: 840 }, { label: '1kg', val: 1680 }] },
+  { id: 34, name: 'Lotus Biscoff', cat: 'signature-luxury', desc: 'Caramelized Lotus Biscoff spread & biscuit crunch', img: '', prices: [{ label: '500gm', val: 840 }, { label: '1kg', val: 1680 }] },
+  { id: 35, name: 'Nutella Chocolate', cat: 'signature-luxury', desc: 'Loaded with rich Nutella hazelnut chocolate', img: '', prices: [{ label: '500gm', val: 840 }, { label: '1kg', val: 1680 }] },
+  { id: 36, name: 'Kesar Pista', cat: 'signature-luxury', desc: 'Royal saffron & pistachio infused luxury cake', img: '', prices: [{ label: '500gm', val: 840 }, { label: '1kg', val: 1680 }] },
+  { id: 37, name: 'Hazelnut Crunch', cat: 'signature-luxury', desc: 'Roasted hazelnut praline with crisp chocolate layers', img: '', prices: [{ label: '500gm', val: 840 }, { label: '1kg', val: 1680 }] },
+  { id: 38, name: 'Strawberry Cheesecake', cat: 'signature-luxury', desc: 'Velvety cheesecake topped with fresh strawberry compote', img: '', prices: [{ label: '500gm', val: 700 }, { label: '1kg', val: 1350 }] },
+  { id: 39, name: 'Blueberry Cheesecake', cat: 'signature-luxury', desc: 'Creamy cheesecake finished with blueberry glaze', img: '', prices: [{ label: '500gm', val: 700 }, { label: '1kg', val: 1350 }] },
+  { id: 40, name: 'Kunafa Pistachio Choco Cake', cat: 'signature-luxury', desc: 'Crispy kunafa, pistachio cream & rich chocolate', img: '', prices: [{ label: '500gm', val: 800 }, { label: '1kg', val: 1600 }] },
+  { id: 41, name: 'Tres Leches Cake', cat: 'signature-luxury', desc: 'Ultra-moist three-milk sponge with whipped cream', img: '', prices: [{ label: '500gm', val: 700 }, { label: '1kg', val: 1350 }] },
 ];
 
 const TESTIMONIALS = [
@@ -174,6 +188,12 @@ function toggleSearch() {
     document.getElementById('searchInput').value = '';
   }
 }
+function renderProductImage(img, name, className) {
+  return img
+    ? `<img class="${className}" src="${img}" alt="${name}" loading="lazy">`
+    : `<div class="${className} product-img-blank" aria-hidden="true"></div>`;
+}
+
 function handleSearch(val) {
   const res = document.getElementById('searchResults');
   if (!val.trim()) { res.innerHTML = ''; return; }
@@ -188,7 +208,7 @@ function handleSearch(val) {
   }
   res.innerHTML = matches.map(p => `
     <div class="search-result-item" onclick="openProductModal(${p.id}); toggleSearch();">
-      <img class="search-result-img" src="${p.img}" alt="${p.name}" loading="lazy">
+      ${renderProductImage(p.img, p.name, 'search-result-img')}
       <div class="search-result-info">
         <strong>${p.name}</strong>
         <span>from ₹${p.prices[0].val}</span>
@@ -241,7 +261,7 @@ function productCardHTML(p) {
   return `
     <div class="product-card fade-up" id="pc-${p.id}">
       <div class="product-img-wrap">
-        <img class="product-img" src="${p.img}" alt="${p.name}" loading="lazy">
+        ${renderProductImage(p.img, p.name, 'product-img')}
         ${p.badge ? `<span class="product-badge ${badgeClass}">${p.badge}</span>` : ''}
       </div>
       <div class="product-body">
@@ -367,7 +387,7 @@ function renderCartItems() {
       : '';
     return `
       <div class="cart-item">
-        <img class="cart-item-img" src="${c.img}" alt="${c.name}" loading="lazy">
+        ${renderProductImage(c.img, c.name, 'cart-item-img')}
         <div class="cart-item-info">
           <div class="cart-item-name">${c.name}</div>
           <div class="cart-item-size">${c.size}</div>
@@ -491,7 +511,7 @@ function openProductModal(id) {
     </div>`;
 
   document.getElementById('productModalInner').innerHTML = `
-    <img class="modal-img" src="${p.img}" alt="${p.name}" loading="lazy">
+    ${renderProductImage(p.img, p.name, 'modal-img')}
     <div class="modal-info">
       <div class="modal-name">${p.name}</div>
       <div class="modal-desc">${p.desc}</div>
